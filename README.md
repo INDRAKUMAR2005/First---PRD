@@ -1,14 +1,16 @@
 # HireReady — Campus Placement Application Checker
 ## Day 2 Java Project
 
-HireReady is a Java console application that checks candidate eligibility for placement drives based on academic and performance criteria.
+HireReady is a simple Java console application I built to check if a student is eligible to apply for campus placement drives. It stores a student's academic profile and checks it against eligibility rules in a specific order, then prints a report showing whether they can apply or what they need to fix first.
+
+The project is built using only basic Java concepts like variables, data types, operators, and if-else conditions. There are no loops, arrays, custom classes, custom methods, Scanner, or exception handling.
 
 ---
 
 ## Team Details
 - **Team Name**: 10
 - **Team Lead**: INDRAKUMAR
-- **Team Members**:
+- **Team Members**: 
   1. INDRAKUMAR
 
 ---
@@ -21,7 +23,7 @@ HireReady is a Java console application that checks candidate eligibility for pl
 ---
 
 ## Test Result Table
-All 11 test cases were manually validated by running the program with different variable values.
+I tested the program manually by editing the hardcoded variable values in `Main.java` and running it 11 times. Here are the results:
 
 | Test ID | Scenario | Expected Result | Actual Result | Status |
 |---------|----------|-----------------|---------------|--------|
@@ -42,36 +44,37 @@ All 11 test cases were manually validated by running the program with different 
 ## Project Summary
 
 ### What We Built
-A Java console application that stores candidate placement profile data, calculates aptitude and coding percentages, and checks them against company rules in a specific priority order.
+A basic Java console application that takes candidate information, calculates assessment percentages, checks them against minimum criteria, and reports whether the application is eligible, on hold, or rejected.
 
 ### Java Concepts Used
-- Primitive data types (`int`, `double`, `boolean`) and `String`
-- Relational, Arithmetic, and Logical operators
-- Decimal division with explicit `(double)` type casting
-- Conditional statements (`if`, `else if`, `else`)
+- Basic data types (`int`, `double`, `boolean`, `String`)
+- Math operators and logical operators (`&&`, `||`, `!`)
+- Explicit type casting `(double)` to handle decimals
+- `if`, `else if`, and `else` statements for decision making
 
 ### Calculation Implemented
-- **Aptitude Percentage**: `((double) aptitudeCorrectAnswers / aptitudeTotalQuestions) * 100`
-- **Coding Percentage**: `((double) codingTestCasesPassed / codingTotalTestCases) * 100`
+- **Aptitude Percentage**: `(double) aptitudeCorrectAnswers / aptitudeTotalQuestions * 100`
+- **Coding Percentage**: `(double) codingTestCasesPassed / codingTotalTestCases * 100`
+I cast the correct answers to a `double` first so that the division preserves decimal places instead of rounding down to `0`.
 
 ### Most Difficult Condition
-Checking graduation year eligibility, which required a compound condition using `&&` to ensure the year is between 2025 and 2027:
+Checking the graduation year criteria. I had to use a compound condition with logical AND (`&&`) to make sure the year falls exactly between 2025 and 2027:
 `graduationYear >= 2025 && graduationYear <= 2027`
 
 ### Integer Division Issue
-Dividing integers directly truncated decimal results to `0.0`. We fixed it by using `(double)` casting on the correct answers before division to ensure precise decimal division.
+When dividing two integers like `38 / 50` in Java, the output is `0` because it drops the decimals. Multiplying by `100` still gives `0.0`. I fixed this by casting the first integer to `(double)` before division, which yields `76.0`.
 
 ### Boundary Value Learned
-Using `>=` rather than `>` is critical so that candidates meeting the exact minimum values (such as 60% aptitude or 70% coding) are correctly marked as eligible.
+Using `>=` and `<=` instead of `>` and `<` is very important. This ensures students who have the exact minimum score required (like 60% aptitude or 70% coding) are correctly accepted.
 
 ### Logical Error Corrected
-Ensured priority check logic evaluates criteria in the company's designated order, showing only the first corrective action when multiple conditions fail.
+At first, the program checked conditions out of order. If a student failed multiple criteria (e.g. low degree and active backlogs), the program would print the backlog error first instead of the degree error. I fixed this by arranging the `if-else` blocks in the exact priority order specified by the company.
 
 ### Team Collaboration
-This project was completed individually by setting up project structure, designing check priorities, implementing calculations, testing, and documentation.
+I worked on this project alone, handling everything from set up, code logic, manual testing, formatting the output, and writing the documentation.
 
 ### Next Feature
-Using loops and arrays to scan and check multiple student profiles in a single execution.
+When loops and arrays are introduced, I would like to upgrade the code to process a whole batch of students at once instead of manually editing variables for a single student.
 
 ---
 
@@ -86,9 +89,9 @@ Using loops and arrays to scan and check multiple student profiles in a single e
 - **One Boolean expression I created**: `backlogEligible = activeBacklogs == 0`
 - **One condition I implemented**: `if (applicationEligible)`
 - **One test case I executed**: TC-10 (Exact boundary values)
-- **One mistake I identified**: Missing casting in early runs leading to 0% scores
-- **One thing I learned**: How priority order dictates conditional flow
-- **One improvement I will make**: Implement interactive Scanner input for candidates
+- **One mistake I identified**: Division truncation returning 0% for test results due to integer division.
+- **One thing I learned**: How check priority impacts the reported error in multi-failure scenarios.
+- **One improvement I will make**: Implement interactive Scanner input for candidates.
 
 ---
 
