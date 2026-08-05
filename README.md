@@ -81,7 +81,7 @@ I used these values inside the program for each day (1 to 7):
 
 ---
 
-## Project 1: HireReady — Campus Placement Application Checker
+## Project 1: first PRD/HireReady — Campus Placement Application Checker
 
 HireReady is a simple Java console application I built to check if a student is eligible to apply for campus placement drives. It stores a student's academic profile and checks it against eligibility rules in a specific order, then prints a report showing whether they can apply or what they need to fix first.
 
