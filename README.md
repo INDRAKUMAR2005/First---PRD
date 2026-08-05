@@ -10,9 +10,19 @@ Repository URL: https://github.com/INDRAKUMAR2005/First---PRD.git
 
 ## Project 2: second PRD/Learning-Streak-Productivity-Tracker (Requirement 15)
 
-### Submission Details
-Submission Time: August 5, 2026, 7 PM  
-Submission Status: Completed  
+NAME : Indrakumar.M  
+EMAIL: indrakumar2005@gmail.com  
+REPOSITORY URL: https://github.com/INDRAKUMAR2005/First---PRD.git  
+ASSIGNED REQUIREMENT NUMBER: 15  
+PROJECT TITLE: second PRD/Learning-Streak-Productivity-Tracker  
+REQUIRED FILES STATUS: Completed  
+HARD-CODED VALUES STATUS: Completed  
+RUNTIME INPUT STATUS: Completed  
+PROGRAM STATUS: Completed  
+OUTPUT STATUS: Completed  
+EXPLANATION STATUS: Completed  
+SUBMISSION TIME: August 5, 2026, 7 PM  
+FINAL STATUS: Completed  
 
 ### Project Summary
 
@@ -82,6 +92,20 @@ I used these values inside the program for each day (1 to 7):
 ---
 
 ## Project 1: first PRD/HireReady — Campus Placement Application Checker
+
+NAME : Indrakumar.M  
+EMAIL: indrakumar2005@gmail.com  
+REPOSITORY URL: https://github.com/INDRAKUMAR2005/First---PRD.git  
+ASSIGNED REQUIREMENT NUMBER: Eligibility Checker  
+PROJECT TITLE: first PRD/HireReady  
+REQUIRED FILES STATUS: Completed  
+HARD-CODED VALUES STATUS: Completed  
+RUNTIME INPUT STATUS: Completed  
+PROGRAM STATUS: Completed  
+OUTPUT STATUS: Completed  
+EXPLANATION STATUS: Completed  
+SUBMISSION TIME: Completed  
+FINAL STATUS: Completed  
 
 HireReady is a simple Java console application I built to check if a student is eligible to apply for campus placement drives. It stores a student's academic profile and checks it against eligibility rules in a specific order, then prints a report showing whether they can apply or what they need to fix first.
 
