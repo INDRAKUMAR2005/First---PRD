@@ -3,7 +3,7 @@ Email: indrakumar2005@gmail.com
 Team Number: 10  
 GitHub Username: INDRAKUMAR2005  
 Assigned Requirement Number: 15  
-Project Title: Learning-Streak-Productivity-Tracker  
+Project Title: second PRD/Learning-Streak-Productivity-Tracker  
 
 Understanding of the requirement:
 I need to write a program that checks a student's learning details for seven days. It will count completed days, missed days, productive days, and calculate streaks, totals, averages, and a final consistency category with a message.

@@ -8,7 +8,7 @@ Repository URL: https://github.com/INDRAKUMAR2005/First---PRD.git
 
 ---
 
-## Project 2: Learning-Streak-Productivity-Tracker (Requirement 15)
+## Project 2: second PRD/Learning-Streak-Productivity-Tracker (Requirement 15)
 
 ### Submission Details
 Submission Time: August 5, 2026, 7 PM  
